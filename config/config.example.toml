@@ -1,0 +1,25 @@
+# Copy to config.toml in the same directory and fill in your endpoints and keys.
+
+[models.chat]
+api_key = "YOUR_API_KEY"
+model = "YOUR_MODEL"
+base_url = "https://your-endpoint/v1"
+temperature = 0.0
+timeout = 180.0
+
+[neo4j]
+uri = "bolt://YOUR_NEO4J_HOST:7687"
+username = "neo4j"
+password = "YOUR_PASSWORD"
+database = "neo4j"
+
+[embedding]
+url = "http://YOUR_RETRIEVAL_HOST:8000/v1/embeddings"
+model = "YOUR_EMBEDDING_MODEL"
+
+[rerank]
+url = "http://YOUR_RETRIEVAL_HOST:8000/v1/rerank"
+model = "YOUR_RERANK_MODEL"
+
+[bm25]
+url = "http://YOUR_RETRIEVAL_HOST:8000/bm25"

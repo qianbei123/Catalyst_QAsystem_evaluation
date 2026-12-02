@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Project
+config/config.toml
+outputs/
+results/
+.DS_Store
